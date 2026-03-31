@@ -1,0 +1,7 @@
+DOM - https://dom.spec.whatwg.org/
+ECMA - https://tc39.es/ecma262/
+WC - WebComponents - https://www.webcomponents.org/
+WCP - polyfills - https://www.webcomponents.org/polyfills
+MDN - HTML - https://developer.mozilla.org/en-US/docs/Web/HTML
+ABL - https://docs.progress.com/bundle/abl-reference/page/ABL-Syntax-Reference.html
+SC - https://smartclient.com/product/documentation.jsp
